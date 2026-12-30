@@ -1,0 +1,7 @@
+OK   01 cl100k_base: 342 -> 224 (ожидается 342 -> 224)
+OK   01 слова: 122 -> 71 (ожидается 122 -> 71)
+OK   01 SKILL.md: frontmatter name/description
+OK   01 выход содержит четыре блока
+OK   01 ключевые ограничения исходного запроса сохранены
+
+EXAMPLE VERIFICATION: OK
